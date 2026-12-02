@@ -13,8 +13,7 @@
     "bin/mycelium",
     "templates/**/*",
     "README.md",
-    "LICENSE",
-    "GPT-PRO-notes/**/*"
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json && npm run build:ui",
