@@ -159,6 +159,7 @@ npm run docker:build-worker
 - ADRs: `docs/architecture/adr/`
 - Ops runbooks: `docs/ops/`
 - Spec traceability: `docs/spec-traceability.md`
+- Planning notes and history: `docs/planning/`, `docs/history/`
 
 
 ## Repo layout (high level)
