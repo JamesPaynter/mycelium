@@ -4,7 +4,7 @@
 - Project: `pilot-local` in `/tmp/pilot-mycelium` (fresh clone of this repo).
 - Worker mode: `--local-worker` (Codex runs on host; Docker available but not required for this pass).
 - Doctor command: fail-once guard via `WORKER_FAIL_ONCE_FILE`, then `npm test -- --runInBand`.
-- Tasks planned from `planning-docs/pilot-run.md` → 3 doc-only tasks (`.tasks/001-003`).
+- Tasks planned from `docs/planning/pilot-run.md` → 3 doc-only tasks (`.tasks/001-003`).
 - Run ID: `20260114-140052`; logs live under `~/.mycelium/logs/pilot-local/run-20260114-140052/`.
 
 ## Metrics (run 20260114-140052)
@@ -24,7 +24,7 @@
 - Network pulls: ensure base images can be fetched before `run` or prebuild the worker image (`npm run docker:build-worker`).
 
 ## Re-run commands
-- Plan: `npm run dev -- plan --project pilot-local --input /workspace/packages/planning-docs/pilot-run.md`
+- Plan: `npm run dev -- plan --project pilot-local --input /workspace/packages/docs/planning/pilot-run.md`
 - Run (local worker): `npm run dev -- run --project pilot-local --local-worker --max-parallel 1`
 - Inspect: `npm run dev -- status --project pilot-local` and `npm run dev -- logs query --run-id 20260114-140052`
 - Cleanup: `npm run dev -- clean --project pilot-local --run-id 20260114-140052 --force`
